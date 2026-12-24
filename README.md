@@ -3,7 +3,6 @@
 ### Krabi Technical College (KBTC) 🎓
 *นักศึกษา ปวช.2 สาขาเทคโนโลยีสารสนเทศ (Information Technology)*
 
-> *"ขอให้เจอแต่สิ่งดีๆในวันข้างหน้า"* ✨
 
 ---
 
@@ -13,6 +12,13 @@
 * 🎨 Interests: **Web Design**, **2D Game Development**, and **2D Animation**
 
 ---
+Certificate
+<img src="<img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/3f782105-d724-4991-945f-23884acb0653" />
+" alt="My Profile Image" width="220" align="right" />
+
+---
+
+### 🛠️ Tech Stack & Skills
 
 ### 🛠️ Tech Stack & Skills
 
