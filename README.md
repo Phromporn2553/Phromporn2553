@@ -1,10 +1,10 @@
-# Hi 👋 My name is Phromporn Nuannun
-
-### Krabi Technical College (KBTC) 🎓
-*นักศึกษา ปวช.2 สาขาเทคโนโลยีสารสนเทศ (Information Technology)*
-
-
----
+# ✦ ──── ✧ Welcome to my profile! ✧ ──── ✦
+# ✨ 👋 Hi, My name is **Phromporn Nuannun** ✨
+─── ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ───
+### 🎓 **Krabi Technical College (KBTC)** ✦
+*✨ นักศึกษา ปวช.2 สาขาเทคโนโลยีสารสนเทศ (Information Technology) ✨*
+─── ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ───
+*Learning & coding with passion!* 🚀
 
 ### 📌 About Me
 * 🌍 Based in: **Krabi, Thailand**
