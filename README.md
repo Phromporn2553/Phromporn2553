@@ -16,7 +16,7 @@
 * 🏨ศึกษามัธยมต้น1-3 ที่โรงเรียนโยธินบำรุง (จังหวัดนครศรีธรรมราช),ปัจจุบันศึกษาอยู่ที่ วิทยาลัยเทคนิคกระบี่
   
 ---
-### 🪄 certificate
+### 💡 certificate
 <img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/3f782105-d724-4991-945f-23884acb0653" />
 <img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/ba2d610e-449a-4fab-bcb9-bce896db682c" />
 
