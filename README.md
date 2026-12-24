@@ -1,8 +1,8 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Welcome+to+my+profile!;Hi%2C+I'm+Phromporn+Nuannun" alt="Typing SVG" />
 </div>
-> # ✦ ──── ✧ Welcome to my profile! ✧ ──── ✦
-# ✨ 👋 Hi, My name is **Phromporn Nuannun** ✨
+
+# ✨ 👋**Phromporn Nuannun** ✨
 ─── ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ───
 ### 🎓 **Krabi Technical College (KBTC)** ✦
 *✨ นักศึกษา ปวช.2 สาขาเทคโนโลยีสารสนเทศ (Information Technology) ✨*
