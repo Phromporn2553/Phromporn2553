@@ -19,8 +19,6 @@
 
 ### 🛠️ Tech Stack & Skills
 
-### 🛠️ Tech Stack & Skills
-
 <p align="left">
   <!-- Linux -->
   <a href="https://www.linux.org" target="_blank" rel="noreferrer">
