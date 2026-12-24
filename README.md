@@ -14,7 +14,8 @@
 ---
 Certificate
 <img src="<img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/3f782105-d724-4991-945f-23884acb0653" />
-" alt="My Profile Image" width="220" align="right" />
+<img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/ba2d610e-449a-4fab-bcb9-bce896db682c" />
+
 
 ---
 
