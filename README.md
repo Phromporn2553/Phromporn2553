@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Welcome+to+my+profile!;Hi%2C+I'm+Phromporn+Nuannun" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Welcome+to+my+profile!;" alt="Typing SVG" />
 </div>
 
 # ✨ 👋**Phromporn Nuannun** ✨
