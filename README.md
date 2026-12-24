@@ -10,7 +10,7 @@
 * 🌍 Based in: **Krabi, Thailand**
 * ✉️ Contact Email: [68219010039@kbtc.ac.th](mailto:68219010039@kbtc.ac.th)
 * 🎨 Interests: **Web Design**, **2D Game Development**, and **2D Animation**
-* ศึกษามัธยมต้น1-3 ที่โรงเรียนโยธินบำรุง (จังหวัดนครศรีธรรมราช),ปัจจุบันศึกษาอยู่ที่ วิทยาลัยเทคนิคกระบี่
+* 🏨ศึกษามัธยมต้น1-3 ที่โรงเรียนโยธินบำรุง (จังหวัดนครศรีธรรมราช),ปัจจุบันศึกษาอยู่ที่ วิทยาลัยเทคนิคกระบี่
 
 
 <img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/3f782105-d724-4991-945f-23884acb0653" />
